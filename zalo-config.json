@@ -234,6 +234,11 @@
       "hwid": "F4F7-A6D2-B500-EF10",
       "expiresAt": 1801057071962,
       "signature": "ZWsB1xKWFI_7vGIM2aUnqD689R1buPb7tlA4j-8Ey98AbzQjDQV3X9NElAl31zrixapumG0tMZd1WE1LTY9iCQ"
+    },
+    {
+      "hwid": "D04F-817C-F80F-B5CA",
+      "expiresAt": 1801131851391,
+      "signature": "0ss5IOVIOHWDnOCuFPASnXLZPw5w-RcoNbJFR0aKkIaPvZsx63AIhft0m6TcbZWZbsMgVU_PC_Gz7P3Af0swAg"
     }
   ],
   "revoked": [
