@@ -241,14 +241,14 @@
       "signature": "xVlC7eJOPd2kzlu9MCNldpKM3_pwiNJq_Qt4-kKyV4glDChnw_0FmsguVxS2OXyG3jP3LZWigfJUT60THXbVAA"
     },
     {
-      "hwid": "FEDD-57EC-9A53-C9DC",
-      "expiresAt": 1798638010786,
-      "signature": "va7H813LCW9O68_xmt4r5lyhbGpivk9fETAqz2nE5wPzX3y_2BPSmlHW3EAbf2pyRvXIY4ieMa_nSUMrfKSzDA"
-    },
-    {
       "hwid": "71D7-FC59-C32E-78E2",
       "expiresAt": 1798638651780,
       "signature": "oeO1rh6FxuLmK_Dvz5CyP33CFZbXnq6M4SsO9qI7OpmmzgNp0026p11MwzIlfrIEhiq3eA87Xp0oh3BOsnZaDQ"
+    },
+    {
+      "hwid": "FEDD-57EC-9A53-C9DC",
+      "expiresAt": 1798639165820,
+      "signature": "tfJJAkmtv0hGmXeIRl873hUNPFNjgWyU1HZPWXZXzcwf-Oye2qQK2hpsIC41k8uDb1OUxVtCCW1ri7q6FyMTDA"
     }
   ],
   "revoked": [
