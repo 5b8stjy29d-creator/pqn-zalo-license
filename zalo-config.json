@@ -216,11 +216,6 @@
       "signature": "RN25RnetohwRrgidAb0880G10OBzK5EPF12utm7hmxtZU9CUvZgZuUIY4-mNSUcwhxRNARrHs-ADgx9V3lIzBQ"
     },
     {
-      "hwid": "FEDD-57EC-9A53-C9DC",
-      "expiresAt": 1798353478219,
-      "signature": "mdGbFUtpld0cwg2h9zo_94ckBU9GuSNgGSUWO5371zt9B4uEDkzWsaovy5NEp6IZJeiaJPXhzS0tLtbpdZAFDg"
-    },
-    {
       "hwid": "D8A6-CCA3-D502-4B6E",
       "expiresAt": 1798425705296,
       "signature": "f-CYA2HPl2NAELaNW8iRUkj1N35zOrsILX4JqMVGeMYnyx33G7_gCGXITbcr3-X4AOIjhuDBOn_AN13hW1t4Cw"
@@ -239,6 +234,11 @@
       "hwid": "D04F-817C-F80F-B5CA",
       "expiresAt": 1801131851391,
       "signature": "0ss5IOVIOHWDnOCuFPASnXLZPw5w-RcoNbJFR0aKkIaPvZsx63AIhft0m6TcbZWZbsMgVU_PC_Gz7P3Af0swAg"
+    },
+    {
+      "hwid": "FEDD-57EC-9A53-C9DC",
+      "expiresAt": 1798601457679,
+      "signature": "kpUc1IL3ZyNrUmeRMPPBvzL2B6kckmIo5NWk18fDDVffQXSzVB0biy1fu2y_hAT8RNpZoTQzGXUjxzOoZRhQBQ"
     }
   ],
   "revoked": [
