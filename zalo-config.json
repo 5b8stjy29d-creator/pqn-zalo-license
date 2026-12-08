@@ -259,6 +259,11 @@
       "hwid": "15DA-F861-5293-3BA7",
       "expiresAt": 1798969479404,
       "signature": "dtpnukXxbqL6qIfvLtPgxTC8pgOBK7pDf45esFw1B0DqLNaLY5bg-JG4j_HqZogETxskMTAnHq73rAmM-xReAA"
+    },
+    {
+      "hwid": "71BD-1750-2709-9F31",
+      "expiresAt": 1799295901621,
+      "signature": "TieYhg40hfrGvgREsLt5Njr5t_jh5GWNVUst23Tre8se6pTUf0Ea-fPmREPhVtHnqNQfwfw3Lobt3NYDY7Y6CQ"
     }
   ],
   "revoked": [
