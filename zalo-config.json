@@ -264,6 +264,11 @@
       "hwid": "D7CD-FE16-3D61-AA0D",
       "expiresAt": 1800943675441,
       "signature": "I1lGRdeNrOoiMVlmoOXYDpoDCnBdiyuDnILC94_EGbdYSzmPDdoaq6eqtRnW6aXoOCn24_-NXkyyIsGs7k31Dw"
+    },
+    {
+      "hwid": "C209-2B18-9AEA-9994",
+      "expiresAt": 1800499608508,
+      "signature": "nFeKTXaaJ8tkoQ3vxI-1h7tohyiobuQ0lKS20pxAG1_FnjWLEODry_f8wK0JLsn3YlkEyY6fVLZZ9itrlH88Aw"
     }
   ],
   "revoked": [
