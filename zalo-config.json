@@ -269,6 +269,11 @@
       "hwid": "FEDD-57EC-9A53-C9DC",
       "expiresAt": 1800841345475,
       "signature": "ZHf0WFvynaKjVWXXuf4b7vXr8Bc9Pebb5WAMNYgINXfhNcZZl_GKYE43vCIDp6od7zJdOGlKMQc4wWTJi8DBDg"
+    },
+    {
+      "hwid": "09E0-95CF-F3E9-ECD7",
+      "expiresAt": 1800930454000,
+      "signature": "shhGIuFhE68ZYNNLu6DckZ2NZQEq7efeaPzjedvBhtZU6cBWkTuxVjGQWlbDMxKfHqKy6kQ6wxgl3YQjS_aeDw"
     }
   ],
   "revoked": [
