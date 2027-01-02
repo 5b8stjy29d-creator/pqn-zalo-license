@@ -284,6 +284,11 @@
       "hwid": "A77A-38D8-64C6-C002",
       "expiresAt": 1801479245732,
       "signature": "j9dQdXHyvKglqHizt2bYUY0ykZy1yM2WVW4ZRG4hA6413-fn-ZFNOSJ4MMoJQ39dMwCrdvqx369Ju5kAcGduDQ"
+    },
+    {
+      "hwid": "6FE4-07F8-433C-03CE",
+      "expiresAt": 1801482145135,
+      "signature": "q-VTnJVOcITa112AtwKFpe1VNe8Nw_gYBZZlVceSL06YAQsIPAAoZn6u-pfrFXr6ZuJ_uN_hunsO2zKEqLx1AA"
     }
   ],
   "revoked": [
